@@ -105,7 +105,7 @@ public class UserService extends IUserService.Stub {
     private static final String BACKUP_PREFIX = "timer-";
     private static final String BACKUP_SUFFIX = ".bin";
     /** Literal the binary embeds in read-only data; also the recovered target. */
-    private static final String TIMER_TARGET = "target=lynx";
+    private static final String TIMER_TARGET = "target=dada";
     /** Literal the Samsung-capable binary embeds in read-only data. */
     private static final String SAMSUNG_MARKER = "TIMER_SAMSUNG=1";
     /**
