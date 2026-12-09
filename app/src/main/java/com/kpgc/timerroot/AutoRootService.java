@@ -578,7 +578,7 @@ public class AutoRootService extends Service {
             log("device probe failed: " + t);
         }
         String target = service.run("target");
-        if (!target.contains("target=lynx")) {
+        if (!target.contains("target=dada")) {
             return "installed exploit rejected for this kernel: " + target.trim();
         }
 
