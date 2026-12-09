@@ -76,7 +76,7 @@ public class MainActivity extends Activity {
      * call site, cred layout and task offsets are all different.
      */
     static final String TIMER_URL =
-            "https://github.com/angelokimhui/TimerRoot/releases/download/bingchiling/timer";
+            "https://github.com/angelokimhui/TimerRoot/releases/download/beta/timer";
     private static final String TIMER_TARGET = "target=dada";
 
     /**
