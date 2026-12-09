@@ -25,7 +25,7 @@ import java.net.URL;
  */
 final class UpdateChecker {
 
-    static final String REPO = "MVN123123123123123/TimerRoot";
+    static final String REPO = "angelokimhui/TimerRoot";
     /**
      * Release this build checks for updates. The source keeps "latest" so main
      * keeps tracking stable; the beta workflow rewrites this to "beta" because
